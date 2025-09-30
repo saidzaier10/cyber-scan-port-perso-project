@@ -584,7 +584,7 @@ Ce projet est sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour plus de 
 ```
 MIT License
 
-Copyright (c) 2024 Said ZAIER
+Copyright (c) 2025 Said ZAIER
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -614,14 +614,14 @@ SOFTWARE.
 
 ## 🌟 Historique des versions
 
-### Version 2.0 (2024)
+### Version 2.0 (2025)
 - Refactorisation complète avec dataclasses
 - Ajout du mode fast
 - Support des couleurs
 - Amélioration de la gestion d'erreurs
 - Documentation complète
 
-### Version 1.0 (2023)
+### Version 1.0 (2024)
 - Version initiale par Said ZAIER
 - Scan basique TCP
 - Export JSON
